@@ -540,6 +540,14 @@ volume e trasportabilità dei sottoprodotti, ADR-003); OQ-059 (albero
 tecnologico e tecnologie che sbloccano i livelli, collegata a OQ-039 e
 OQ-046).
 
+**Correzione dei riferimenti (v0.70, 1 dicembre 2026):** il testo
+sopra non è stato riscritto. Nel punto «Collegate: OQ-052 e OQ-012
+(quantità e bilanciamento…)» il rimando a OQ-052 era errato: OQ-052 è la
+questione sul calcolo degli slot planetari. La questione che raccoglie
+quantità, tempi e bilanciamento economico delle ricette, comprese le
+quantità dei sottoprodotti, è OQ-061, scorporata da OQ-001; i valori di
+LR restano in OQ-012. La decisione confermata non cambia.
+
 ---
 
 ## ADR-010 — Staging e commit finale dello stato di `World`

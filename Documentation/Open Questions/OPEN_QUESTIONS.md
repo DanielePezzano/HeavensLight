@@ -67,10 +67,10 @@ modificati.
 | OQ-034 | Non assegnata | Coerenza del GDD | Unificazione della descrizione delle anomalie | Aperta | Da valutare | §5.4; §5.9 |
 | OQ-035 | Non assegnata | Specie e popolazione | Specie definitive e regole delle minoranze | Aperta | Da valutare | §6.1–§6.2 |
 | OQ-036 | Non assegnata | Colonie e popolazione | Bilanciamento dei parametri di colonie e popolazione | Proposta | Da valutare | §6.1–§6.6 |
-| OQ-037 | Non assegnata | Colonizzazione e produzione | Costi e tempi delle navi coloniali | Aperta | Da valutare | §6.5; OQ-001 |
+| OQ-037 | Non assegnata | Colonizzazione e produzione | Costi e tempi delle navi coloniali | Aperta | Da valutare | §6.5; OQ-061; ADR-009 |
 | OQ-038 | Non assegnata | Organizzazione sociale | Forme ed effetti dell’organizzazione sociale | Aperta | Da valutare | §6.7; §4.4 |
 | OQ-039 | Non assegnata | Flotte e tecnologia | Componenti delle navi e tecnologie associate | Aperta | Da valutare | §7.5 |
-| OQ-040 | Non assegnata | Flotte e personale | Costi di costruzione e potenziamento dell’Accademia | Aperta | Da valutare | §7.5.2; §4.3; OQ-001 |
+| OQ-040 | Non assegnata | Flotte e personale | Costi di costruzione e potenziamento dell’Accademia | Aperta | Da valutare | §7.5.2; §4.3; OQ-061; ADR-009 |
 | OQ-041 | Non assegnata | Flotte e combattimento | Bilanciamento di danni, scudi, armatura e riparazioni delle navi | Proposta | Da valutare | §7.9; §7.11 |
 | OQ-042 | Non assegnata | Ricerca e sviluppo | Varianti e compatibilità delle installazioni scientifiche | Aperta | Da valutare | §6.8 |
 | OQ-043 | Non assegnata | Ricerca e sviluppo | Fabbisogni di personale delle installazioni scientifiche | Aperta | Da valutare | §6.8 |
@@ -91,6 +91,7 @@ modificati.
 | OQ-058 | Non assegnata | Economia e produzione | Stoccaggio, smaltimento, volume e trasportabilità dei sottoprodotti | Aperta | Da valutare | §4.3.5; ADR-003 |
 | OQ-059 | Non assegnata | Ricerca e sviluppo | Struttura dell'albero tecnologico e tecnologie che sbloccano i livelli | Aperta | Da valutare | §4.3.5 |
 | OQ-060 | Non assegnata | Architettura tecnica | Rappresentazione dello staging, commit e recupero di `World.advanceTo` | Aperta | Da valutare | §1.2.1; §11.1–§11.4; ADR-010 |
+| OQ-061 | Non assegnata | Economia e produzione | Quantità, tempi e bilanciamento economico delle ricette | Aperta | Da valutare | §4.3.5; ADR-009; OQ-012 |
 
 ## 3. Schede delle questioni
 
@@ -601,7 +602,7 @@ automaticamente in fase di migrazione.
 - **Responsabile della decisione:** utente.
 - **Preparazione dell’analisi:** assistente.
 - **Proposta corrente:** nessuna proposta approvata. Eventuali valori o modelli già presenti nel GDD sono indicati come provvisori e non diventano automaticamente decisioni.
-- **Riferimenti:** §6.5; OQ-001.
+- **Riferimenti:** §6.5; OQ-061; ADR-009 (OQ-001, archiviata).
 
 ### OQ-038 — Forme ed effetti dell’organizzazione sociale
 
@@ -643,7 +644,7 @@ automaticamente in fase di migrazione.
 - **Responsabile della decisione:** utente.
 - **Preparazione dell’analisi:** assistente.
 - **Proposta corrente:** nessuna proposta approvata. Eventuali valori o modelli già presenti nel GDD sono indicati come provvisori e non diventano automaticamente decisioni.
-- **Riferimenti:** §7.5.2; §4.3; OQ-001.
+- **Riferimenti:** §7.5.2; §4.3; OQ-061; ADR-009 (OQ-001, archiviata).
 
 ### OQ-041 — Bilanciamento di danni, scudi, armatura e riparazioni delle navi
 
@@ -924,6 +925,20 @@ automaticamente in fase di migrazione.
 - **Preparazione dell’analisi:** assistente.
 - **Proposta corrente:** è confermata la strategia di elaborazione su uno stato temporaneo distinto dallo stato autorevole, con commit finale dopo il completamento degli aggiornamenti previsti (ADR-010). Non sono ancora definiti struttura dello staging, atomicità tecnica del commit, checkpoint o journal, recupero dopo crash/interruzione e persistenza.
 - **Riferimenti:** §1.2.1; §11.1–§11.4; ADR-008; ADR-010.
+
+### OQ-061 — Quantità, tempi e bilanciamento economico delle ricette
+
+- **Area:** Economia e produzione.
+- **Stato:** Aperta.
+- **Priorità:** Non assegnata.
+- **Problema da affrontare:** Definire le quantità di input e output, i tempi di produzione e il bilanciamento economico delle ricette del catalogo, comprese le quantità dei sottoprodotti. Questione scorporata da OQ-001 (archiviata) durante la sua chiusura, con approvazione esplicita dell'utente: la struttura del catalogo è confermata (ADR-009), mentre quantità, tempi e bilanciamento ne sono esclusi. I valori di LR per ricetta restano in OQ-012.
+- **Obiettivo:** definire una specifica verificabile e coerente con la struttura del catalogo confermata e con i sistemi già documentati.
+- **Cosa blocca:** da valutare nell’analisi; non ancora determinato.
+- **Dipendenze:** da valutare; nessun prerequisito viene assunto senza verifica.
+- **Responsabile della decisione:** utente.
+- **Preparazione dell’analisi:** assistente.
+- **Proposta corrente:** nessuna proposta approvata. Eventuali valori già presenti nel GDD sono indicati come provvisori e non diventano automaticamente decisioni.
+- **Riferimenti:** §4.3.5; ADR-009; OQ-012.
 
 ## 4. Questioni risolte e archivio
 

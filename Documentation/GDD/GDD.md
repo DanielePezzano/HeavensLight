@@ -1,7 +1,7 @@
 # Game Design Document — HeavensLight
 
-**Last updated:** 26 novembre 2026  
-**Versione:** 0.69  
+**Last updated:** 1 dicembre 2026  
+**Versione:** 0.70  
 **Stato:** documento di progettazione corrente
 
 Questo documento descrive il modello di gioco corrente. Le decisioni confermate, le proposte e le questioni aperte sono indicate nelle sezioni pertinenti. Le questioni ancora aperte sono gestite in `OPEN_QUESTIONS.md`; la cronologia delle modifiche è mantenuta separatamente in `CHANGELOG.md`.
@@ -1204,7 +1204,7 @@ sono indicate più sotto. Restano da definire (OQ-058): le regole di
 stoccaggio, smaltimento e volume e la trasportabilità dei sottoprodotti;
 le tecnologie specifiche richieste sono in OQ-059 (il solo livello
 tecnologico richiesto è nella tabella dedicata, più sotto); la
-quantità dei sottoprodotti è tracciata in OQ-052.
+quantità dei sottoprodotti è tracciata in OQ-061.
 
 **Catalogo delle ricette: struttura** ([ADR-009](DECISIONS.md#adr-009--struttura-del-catalogo-delle-ricette))
 **[CONFERMATO]**: il catalogo è l'elenco di tutte le ricette con i
@@ -1213,7 +1213,7 @@ raffinazione, componenti e assemblaggi; sottoprodotti; livelli
 tecnologici richiesti) costituiscono la struttura confermata del
 catalogo e sono modificabili in futuro soltanto tramite una nuova
 decisione. Quantità, tempi, LR e bilanciamento economico restano fuori
-dal catalogo e da definire (OQ-052; OQ-012).
+dal catalogo e da definire (OQ-061; OQ-012).
 
 **[CONFERMATO]** Struttura degli input
 delle ricette di raffinazione. Le ricette di raffinazione sono prodotte
@@ -1237,7 +1237,7 @@ Restano da definire: le tecnologie specifiche richieste (OQ-059; per il
 livello tecnologico vedi la tabella dedicata), le regole di stoccaggio,
 smaltimento e volume e la trasportabilità dei sottoprodotti (OQ-058) e
 l'elenco e le fonti dei materiali individuali (OQ-057). Quantità di input e output e
-bilanciamento economico delle ricette sono tracciati in OQ-052; i
+bilanciamento economico delle ricette sono tracciati in OQ-061; i
 valori di LR per ricetta in OQ-012.
 
 **[CONFERMATO]** Sottoprodotti per
@@ -1322,7 +1322,7 @@ livello del cantiere coincide con il livello tecnologico richiesto.
 Restano da definire: la struttura dell'albero tecnologico e dei rami e
 le tecnologie specifiche che sbloccano i livelli (OQ-059; collegata a
 OQ-039 e OQ-046) e la verifica della completezza dell'elenco delle
-strutture. Quantità, tempi e LR non fanno parte del catalogo (OQ-052;
+strutture. Quantità, tempi e LR non fanno parte del catalogo (OQ-061;
 OQ-012).
 
 **Tipi di lavorazione**
