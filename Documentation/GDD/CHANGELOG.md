@@ -1,5 +1,23 @@
 # Changelog — HeavensLight
 
+## Novità v0.70
+
+Corretti i rimandi errati a OQ-052 per quantità, tempi, LR e
+bilanciamento delle ricette: OQ-052 è la questione sul calcolo degli
+slot planetari, mentre la questione sulle quantità delle ricette non
+esisteva. In `OPEN_QUESTIONS.md` creata OQ-061 (Quantità, tempi e
+bilanciamento economico delle ricette; comprende anche le quantità dei
+sottoprodotti; scorporata da OQ-001, archiviata; valori di LR in
+OQ-012). In GDD §4.3.5 sostituito OQ-052 con OQ-061 nei quattro rimandi
+errati; i rimandi legittimi a OQ-052 (slot planetari, §6.10) sono
+invariati. Aggiornati i riferimenti di OQ-037 e OQ-040, che citavano
+OQ-001 (archiviata) per i costi e ora rimandano a OQ-061 e ad ADR-009.
+In `DECISIONS.md` ADR-009: aggiunta una nota di correzione dei
+riferimenti, senza riscrivere il testo approvato; la decisione non cambia.
+Le voci v0.61, v0.66 e v0.68 non sono riscritte: dove citano OQ-052 per
+quantità, tempi e bilanciamento delle ricette, va letto OQ-061.
+Aggiornata la versione del GDD (0.70; 1 dicembre 2026). Nessun nuovo ADR.
+
 ## Novità v0.69
 
 In §1.2.1 definita la strategia architetturale per l'atomicità di
