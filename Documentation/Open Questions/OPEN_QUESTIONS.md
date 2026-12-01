@@ -956,7 +956,7 @@ finale e riferimenti al GDD e all’eventuale ADR.
   tecnologici richiesti (L1–L5). Le ricette restano modificabili tramite
   una nuova decisione. Riferimenti: GDD §4.3.5 (v0.68); ADR-009;
   ADR-003 (sottoprodotti opzionali). Questioni derivate: OQ-057, OQ-058,
-  OQ-059; quantità e LR in OQ-052 e OQ-012.
+  OQ-059; quantità, tempi e bilanciamento in OQ-061; LR in OQ-012.
 
 ### Elementi già confermati o risolti prima della migrazione
 

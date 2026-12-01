@@ -1,5 +1,19 @@
 # Changelog — HeavensLight
 
+## Novità v0.71
+
+Corretti i rimandi obsoleti rimasti dopo v0.70. In GDD: §5.11 (moltiplicatore
+dei livelli di ricchezza) ora rimanda a OQ-061 invece di OQ-001
+(archiviata); §6.5 (costi della nave coloniale) rimanda a OQ-037 e OQ-061;
+§7.5.2 (costi dell'Accademia) rimanda a OQ-040 e OQ-061. In
+`OPEN_QUESTIONS.md`: nella scheda archiviata di OQ-001, «quantità e LR in
+OQ-052 e OQ-012» corretto in «quantità, tempi e bilanciamento in OQ-061; LR
+in OQ-012». Le voci v0.61, v0.66 e v0.68 non sono riscritte: dove citano
+OQ-052 per quantità, tempi e bilanciamento delle ricette, va letto OQ-061
+(come già indicato in v0.70). I rimandi a OQ-052 sugli slot planetari sono
+invariati. Aggiornata la versione del GDD (0.71; 1 dicembre 2026). Nessuna
+decisione nuova e nessun nuovo ADR.
+
 ## Novità v0.70
 
 Corretti i rimandi errati a OQ-052 per quantità, tempi, LR e
