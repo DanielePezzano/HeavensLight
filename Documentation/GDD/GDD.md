@@ -1,7 +1,7 @@
 # Game Design Document — HeavensLight
 
 **Last updated:** 1 dicembre 2026  
-**Versione:** 0.70  
+**Versione:** 0.71  
 **Stato:** documento di progettazione corrente
 
 Questo documento descrive il modello di gioco corrente. Le decisioni confermate, le proposte e le questioni aperte sono indicate nelle sezioni pertinenti. Le questioni ancora aperte sono gestite in `OPEN_QUESTIONS.md`; la cronologia delle modifiche è mantenuta separatamente in `CHANGELOG.md`.
@@ -2530,7 +2530,7 @@ Le regole di rischio dettagliate restano da affinare in bilanciamento.
 
 I corpi non elencati hanno ricchezza assente per quella risorsa, salvo
 eccezioni. Il moltiplicatore numerico di ogni livello è da definire con
-le ricette (OQ-001) [PROPOSTA: ×0 / ×0,5 / ×1 / ×1,5 / ×2,5].
+le ricette (OQ-061) [PROPOSTA: ×0 / ×0,5 / ×1 / ×1,5 / ×2,5].
 
 ### 5.12 Relazioni territoriali e utilizzo dei corpi celesti [CONFERMATO]
 
@@ -2738,7 +2738,7 @@ capacità effettiva degli impianti (§4.4).
     (§3.6.1, §5.5).
 -   Nave coloniale base [PROPOSTA]: capacità 0,5 M, velocità come cargo
     di taglia media (§4.6); costi in PC e risorse da definire con le
-    ricette (OQ-001).
+    ricette (OQ-037; OQ-061).
 
 ### 6.6 Colonie, impianti e avamposti
 
@@ -3259,7 +3259,7 @@ eccesso a interi):
 -   La popolazione addestrata esce dalla colonia. Se scende sotto il
     minimo, l'Accademia passa a `Waiting` (condizione interna, §2.5).
 -   Costi di costruzione e potenziamento: progressivi e legati ai PC,
-    da definire con le ricette (OQ-001; OQ-040).
+    da definire con le ricette (OQ-040; OQ-061).
 
 ### 7.6 Svolgimento del combattimento
 
