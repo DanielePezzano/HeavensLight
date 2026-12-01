@@ -34,7 +34,6 @@ modificati.
 |---|---|---|---|---|---|---|
 | OQ-002 | Non assegnata | Risorse e galassia | Depositi naturali e distribuzione delle risorse | Aperta | Da valutare | §4.2; §5.11 |
 | OQ-003 | Non assegnata | Produzione | Estrazione delle risorse | Aperta | Da valutare | §4.3; §5.11 |
-| OQ-004 | Non assegnata | Produzione | Raffinazione e ricette industriali | Aperta | Da valutare | §4.3–§4.4 |
 | OQ-005 | Non assegnata | Produzione e infrastrutture | Reparti integrati e lavorazioni degli impianti | Aperta | Da valutare | §4.3 |
 | OQ-006 | Non assegnata | Integrità strutturale | Punti Struttura e modificatori strutturali | Proposta | Da valutare | §4.3.7 |
 | OQ-007 | Non assegnata | Combattimento e integrità strutturale | Parametri numerici del modello dei danni | Proposta | Da valutare | §4.3.7 |
@@ -127,20 +126,6 @@ automaticamente in fase di migrazione.
 - **Preparazione dell’analisi:** assistente.
 - **Proposta corrente:** nessuna proposta approvata. Eventuali valori o modelli già presenti nel GDD sono indicati come provvisori e non diventano automaticamente decisioni.
 - **Riferimenti:** §4.3; §5.11.
-
-### OQ-004 — Raffinazione e ricette industriali
-
-- **Area:** Produzione.
-- **Stato:** Aperta.
-- **Priorità:** Non assegnata.
-- **Problema da affrontare:** Definire processi di raffinazione, materiali in ingresso, prodotti in uscita ed eventuali sottoprodotti.
-- **Obiettivo:** definire una specifica verificabile e coerente con i sistemi già documentati.
-- **Cosa blocca:** da valutare nell’analisi; non ancora determinato.
-- **Dipendenze:** da valutare; nessun prerequisito viene assunto senza verifica.
-- **Responsabile della decisione:** utente.
-- **Preparazione dell’analisi:** assistente.
-- **Proposta corrente:** nessuna proposta approvata per quantità, tempi e valori. La struttura degli input delle ricette di raffinazione e l'assegnazione dei sottoprodotti sono confermate (ADR-009; §4.3.5); restano aperti i valori numerici, le regole sui sottoprodotti (OQ-058) e le tecnologie specifiche (OQ-059).
-- **Riferimenti:** §4.3–§4.4; §4.3.5; ADR-009.
 
 ### OQ-005 — Reparti integrati e lavorazioni degli impianti
 
@@ -957,6 +942,15 @@ finale e riferimenti al GDD e all’eventuale ADR.
   una nuova decisione. Riferimenti: GDD §4.3.5 (v0.68); ADR-009;
   ADR-003 (sottoprodotti opzionali). Questioni derivate: OQ-057, OQ-058,
   OQ-059; quantità, tempi e bilanciamento in OQ-061; LR in OQ-012.
+- **OQ-004 — Raffinazione e ricette industriali** (area: Produzione).
+  Esito: assorbita (1 dicembre 2026), con approvazione esplicita
+  dell'utente. Nessuna nuova decisione: la struttura degli input di
+  raffinazione e l'assegnazione dei sottoprodotti erano già confermate
+  (ADR-009; GDD §4.3.5, v0.68). Il residuo è coperto da altre questioni:
+  valori numerici (quantità, tempi, bilanciamento) in OQ-061, con i
+  fabbisogni di PC in OQ-012; regole sui sottoprodotti (stoccaggio,
+  trasportabilità) in OQ-058; tecnologie specifiche in OQ-059.
+  Riferimenti: GDD §4.3–§4.4; §4.3.5; ADR-009.
 
 ### Elementi già confermati o risolti prima della migrazione
 

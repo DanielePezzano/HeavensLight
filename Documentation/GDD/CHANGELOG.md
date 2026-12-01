@@ -1,5 +1,18 @@
 # Changelog — HeavensLight
 
+## Aggiornamento documentale successivo a v0.71 (GDD invariato)
+
+In `OPEN_QUESTIONS.md` chiusa OQ-004 (Raffinazione e ricette industriali)
+con esito «assorbita», per decisione esplicita dell'utente: rimossa dal
+backlog attivo e trasferita nell'archivio delle questioni risolte. La
+struttura degli input di raffinazione e l'assegnazione dei sottoprodotti
+erano già confermate (ADR-009; GDD §4.3.5); il residuo è ereditato da
+OQ-061 (quantità, tempi e bilanciamento; LR in OQ-012), OQ-058
+(sottoprodotti) e OQ-059 (tecnologie). Il GDD non contiene rimandi a
+OQ-004: versione e data invariate (0.71). Le voci storiche v0.57, v0.60 e
+v0.68 che citano OQ-004 non sono riscritte. Nessuna decisione nuova e
+nessun nuovo ADR.
+
 ## Novità v0.71
 
 Corretti i rimandi obsoleti rimasti dopo v0.70. In GDD: §5.11 (moltiplicatore
